@@ -1,0 +1,22 @@
+body{
+  color: white;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#0000FF ;
+}
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    background-color: #00008B;
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#0000FF ;
+}
